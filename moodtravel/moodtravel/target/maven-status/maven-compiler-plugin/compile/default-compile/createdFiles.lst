@@ -1,0 +1,16 @@
+com\moodtravel\repository\TripRepository.class
+com\moodtravel\controller\HomeController.class
+com\moodtravel\service\DestinationService.class
+com\moodtravel\service\CustomUserDetailsService.class
+com\moodtravel\controller\DashboardController.class
+com\moodtravel\model\Trip.class
+com\moodtravel\config\DataInitializer.class
+com\moodtravel\MoodTravelApplication.class
+com\moodtravel\repository\UserRepository.class
+com\moodtravel\service\TripService.class
+com\moodtravel\controller\PlannerController.class
+com\moodtravel\config\SecurityConfig.class
+com\moodtravel\model\User.class
+com\moodtravel\model\Destination.class
+com\moodtravel\service\UserService.class
+com\moodtravel\controller\AuthController.class
